@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Happy Women's Day</title>
+
+<style>
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+font-family:Arial;
+background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+text-align:center;
+color:white;
+}
+
+h1{
+font-size:50px;
+}
+
+p{
+font-size:22px;
+max-width:600px;
+}
+
+button{
+padding:15px 30px;
+font-size:18px;
+border:none;
+border-radius:30px;
+background:#ff4d6d;
+color:white;
+cursor:pointer;
+}
+
+#msg{
+display:none;
+margin-top:20px;
+font-size:24px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>🌸 Happy Women's Day 🌸</h1>
+
+<p>
+CHÚC HÂN MỘT NGÀY 8/8 THẬT HẠNH PHÚC, LUÔN XINH ĐẸP VÀ VUI VẺ.
+</p>
+
+<button onclick="show()">Nhấn vào đây 💌</button>
+
+<p id="msg">MÌNH THÍCH HÂN ❤️</p>
+
+<script>
+function show(){
+document.getElementById("msg").style.display="block";
+}
+</script>
+
+</body>
+</html>
